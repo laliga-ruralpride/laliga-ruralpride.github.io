@@ -30,6 +30,10 @@ Pendiente (editar en cada plataforma, requiere login de admin):
   "la liga rural pride" dio 7 impresiones y 4 clics (posición media 5,1).
   El sitemap sigue en "No se ha podido obtener", pero el archivo está bien (200, XML válido,
   enlazado en robots.txt). Al ser una web de una sola página no afecta: se deja así.
+- [ ] **Sacar de Google la URL antigua** `/La-Liga-Rural-Pride/`: el 23 de noviembre seguía
+  indexada (Google no la rastrea desde el 8 de noviembre, aunque ya da 404), así que se pidió
+  una retirada temporal en Search Console → Retirada de URLs. Cuando aparezca como "Retirada",
+  se puede borrar la propiedad antigua de Search Console.
 - [x] **Cambiar enlaces a la web nueva**: Instagram, Linktree, YouTube, Spotify y
   portfolio (hecho el 11 de noviembre).
 - [x] **Quitar el sitemap antiguo** (`/La-Liga-Rural-Pride/sitemap.xml`) de Search Console
