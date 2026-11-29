@@ -3,9 +3,11 @@
 - [ ] **Bloque del single "De Lunes a Viernes"** con el videoclip
   Se mantiene igual, debajo del EP (decidido el 8 de octubre, confirmado el 14 de octubre).
 
-- [ ] **Vídeo en directo** (aparcado el 10 de noviembre)
-  Cuando esté grabado, subirlo a YouTube e incrustarlo en la web
-  (en Biografía o en Contrataciones).
+- [ ] **Vídeo en directo** (retomado el 16 de noviembre; se deja para más adelante)
+  Cuando esté en YouTube, añadir en la página un selector "Videoclip / En directo"
+  (cambio pequeño en la página única).
+
+- [ ] **Conciertos** (para más adelante): la lista sigue vacía a propósito.
 
 ## SEO — que Google nos distinga de la liga de fútbol
 
@@ -30,10 +32,15 @@ Pendiente (editar en cada plataforma, requiere login de admin):
   "la liga rural pride" dio 7 impresiones y 4 clics (posición media 5,1).
   El sitemap sigue en "No se ha podido obtener", pero el archivo está bien (200, XML válido,
   enlazado en robots.txt). Al ser una web de una sola página no afecta: se deja así.
-- [ ] **Sacar de Google la URL antigua** `/La-Liga-Rural-Pride/`: el 23 de noviembre seguía
+- [x] **Sacar de Google la URL antigua** `/La-Liga-Rural-Pride/`: el 23 de noviembre seguía
   indexada (Google no la rastrea desde el 8 de noviembre, aunque ya da 404), así que se pidió
   una retirada temporal en Search Console → Retirada de URLs. Cuando aparezca como "Retirada",
   se puede borrar la propiedad antigua de Search Console.
+  Revisado el 29 de noviembre: ya aparece como **"Retirada temporalmente"**. La web nueva
+  sigue con 2 páginas indexadas y 0 errores; del 10 al 27 de noviembre, 13 clics y 55
+  impresiones (posición media 3,7), 9 clics y 18 impresiones con "la liga rural pride".
+  Ese mismo día se quitó la propiedad antigua de Search Console (la retirada sigue
+  activa porque se pidió desde la propiedad nueva).
 - [x] **Cambiar enlaces a la web nueva**: Instagram, Linktree, YouTube, Spotify y
   portfolio (hecho el 11 de noviembre).
 - [x] **Quitar el sitemap antiguo** (`/La-Liga-Rural-Pride/sitemap.xml`) de Search Console
