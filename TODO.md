@@ -41,6 +41,9 @@ Pendiente (editar en cada plataforma, requiere login de admin):
   impresiones (posición media 3,7), 9 clics y 18 impresiones con "la liga rural pride".
   Ese mismo día se quitó la propiedad antigua de Search Console (la retirada sigue
   activa porque se pidió desde la propiedad nueva).
+  Revisado el 2 de diciembre: todo igual (2 páginas indexadas, 0 errores, URL antigua
+  "Retirada temporalmente"). Del 10 al 30 de noviembre, 13 clics y 59 impresiones
+  (posición media 3,6). La retirada temporal dura unos 6 meses (hasta finales de mayo de 2027).
 - [x] **Cambiar enlaces a la web nueva**: Instagram, Linktree, YouTube, Spotify y
   portfolio (hecho el 11 de noviembre).
 - [x] **Quitar el sitemap antiguo** (`/La-Liga-Rural-Pride/sitemap.xml`) de Search Console
