@@ -44,6 +44,15 @@ Pendiente (editar en cada plataforma, requiere login de admin):
   Revisado el 2 de diciembre: todo igual (2 páginas indexadas, 0 errores, URL antigua
   "Retirada temporalmente"). Del 10 al 30 de noviembre, 13 clics y 59 impresiones
   (posición media 3,6). La retirada temporal dura unos 6 meses (hasta finales de mayo de 2027).
+- [ ] **Que Google muestre "La Liga Rural Pride" y no "GitHub"** encima del resultado
+  (revisar a principios de enero de 2027).
+  El 3 de diciembre seguía saliendo "GitHub". La web ya declara el nombre del sitio
+  (schema `WebSite` y `og:site_name`, desde el 16 de noviembre), pero Google no la
+  rastreaba desde el 11 de noviembre, así que aún no lo había visto. Ese día, en Search
+  Console: la prueba de la URL publicada salió bien (ya lee el canonical), se reenvió
+  `sitemap.xml` (seguía en "No se ha podido obtener") y se pidió indexar la portada.
+  Si en enero sigue saliendo "GitHub", la solución segura es un dominio propio
+  (descartado de momento, 3 de diciembre).
 - [x] **Cambiar enlaces a la web nueva**: Instagram, Linktree, YouTube, Spotify y
   portfolio (hecho el 11 de noviembre).
 - [x] **Quitar el sitemap antiguo** (`/La-Liga-Rural-Pride/sitemap.xml`) de Search Console
