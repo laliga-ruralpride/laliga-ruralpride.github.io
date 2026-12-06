@@ -93,5 +93,14 @@
       "alt": "Pack de la camiseta blanca Rural Pride y el CD del primer EP"
     }
   ],
-  "gigs": []
+  "gigs": [
+    {
+      "date": "2027-07-11",
+      "time": "14:30",
+      "venue": "Festival El Milanito",
+      "city": "Zaratán (Valladolid)",
+      "status": "confirmed",
+      "url": "https://www.instagram.com/festival_elmilanito/"
+    }
+  ]
 }

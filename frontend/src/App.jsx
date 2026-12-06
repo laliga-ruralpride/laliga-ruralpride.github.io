@@ -493,8 +493,24 @@ const GigsSection = ({ gigs }) => {
                     </p>
                   </div>
                   <div className="text-center md:text-left">
-                    <p className="font-['Anton'] text-2xl uppercase">{gig.venue}</p>
-                    <p className="font-mono text-[#888888]">{gig.city}</p>
+                    <p className="font-['Anton'] text-2xl uppercase">
+                      {gig.url ? (
+                        <a
+                          href={gig.url}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="hover:text-[#E11D48] transition-colors"
+                        >
+                          {gig.venue}
+                        </a>
+                      ) : (
+                        gig.venue
+                      )}
+                    </p>
+                    <p className="font-mono text-[#888888]">
+                      {gig.city}
+                      {gig.time && ` · ${gig.time} h`}
+                    </p>
                   </div>
                 </div>
                 <div className="min-w-[150px] text-right">
