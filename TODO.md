@@ -7,7 +7,9 @@
   Cuando esté en YouTube, añadir en la página un selector "Videoclip / En directo"
   (cambio pequeño en la página única).
 
-- [ ] **Conciertos** (para más adelante): la lista sigue vacía a propósito.
+- [ ] **Conciertos**: se van añadiendo según salgan fechas (en `bandData.json`, cada uno
+  admite `time` y `url`). Primero, el 6 de diciembre: Festival El Milanito (Zaratán),
+  11 de julio de 2027 a las 14:30.
 
 ## SEO — que Google nos distinga de la liga de fútbol
 
