@@ -46,6 +46,12 @@ Pendiente (editar en cada plataforma, requiere login de admin):
   Revisado el 2 de diciembre: todo igual (2 páginas indexadas, 0 errores, URL antigua
   "Retirada temporalmente"). Del 10 al 30 de noviembre, 13 clics y 59 impresiones
   (posición media 3,6). La retirada temporal dura unos 6 meses (hasta finales de mayo de 2027).
+  Revisado el 21 de diciembre: 1 página indexada (la portada, último rastreo 3 de diciembre;
+  la otra que salía hasta el ~10 de diciembre era la URL antigua, ahora en "No se ha
+  encontrado (404)", lo esperado). Del 10 de noviembre al 19 de diciembre, 20 clics y 118
+  impresiones (CTR 16,9 %, posición media 3,8); "la liga rural pride" 14 clics/37 impr.,
+  "rural pride" 0/12. El sitemap sigue en "No se ha podido obtener" aunque responde 200 con
+  XML válido: no impide indexar una web de una sola página.
 - [ ] **Que Google muestre "La Liga Rural Pride" y no "GitHub"** encima del resultado
   (revisar a principios de enero de 2027).
   El 3 de diciembre seguía saliendo "GitHub". La web ya declara el nombre del sitio
