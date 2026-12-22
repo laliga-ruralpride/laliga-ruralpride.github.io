@@ -1,2 +1,5 @@
 fotos-originales/
 .DS_Store
+
+# Notas internas: solo en local
+/TODO.md
